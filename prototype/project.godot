@@ -2,7 +2,7 @@ config_version=5
 
 [application]
 config/name="역전 군단"
-run/main_scene="res://battle.tscn"
+run/main_scene="res://phase10/watch.tscn"
 
 [display]
 window/size/viewport_width=900

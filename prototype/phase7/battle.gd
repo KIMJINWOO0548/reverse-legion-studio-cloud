@@ -4,6 +4,8 @@ const Formation = preload("res://phase7/formation.gd")
 const FORMATION_SIZE := Vector2(432, 216)
 const FRAME_INSET := Vector2(2, 2)
 
+@export var formation_script: Script = Formation
+
 var ally_bar: ProgressBar
 var enemy_bar: ProgressBar
 var details_overlay: PanelContainer
@@ -12,7 +14,7 @@ var detail_toggle: Button
 func _ready() -> void:
 	super._ready()
 	fighters.free()
-	var formation := Formation.new()
+	var formation: Formation = formation_script.new()
 	fighters = formation
 	fighters.name = "Formation"
 	arena.add_child(fighters)
